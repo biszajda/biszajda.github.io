@@ -1,11 +1,205 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>biszajda</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brooke Szajda</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 40px;
+            line-height: 1.7;
+            color: #f6d9eb;
+            background-color: #24152f;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            color: #ffb6d9;
+        }
+
+        h2 {
+            margin-top: 35px;
+            border-bottom: 1px solid #805b85;
+            padding-bottom: 5px;
+            color: #f5a9d0;
+        }
+
+        h3 {
+            color: #e9b4dc;
+        }
+
+        h4 {
+            color: #c9a5d4;
+            margin-bottom: 5px;
+            font-style: italic;
+            font-weight: normal;
+        }
+
+        a {
+            color: #ff9dcc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .subtitle {
+            color: #c9a5d4;
+            margin-top: 0;
+        }
+
+        .project {
+            margin-bottom: 30px;
+        }
+
+        .work-in-progress {
+            margin-top: 20px;
+            margin-left: 15px;
+            padding: 5px 20px;
+            border-left: 2px solid #c9a5d4;
+        }
+
+        .work-in-progress p {
+            margin-top: 5px;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding-top: 15px;
+            border-top: 1px solid #805b85;
+            color: #b99ac4;
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
+
 <body>
-  <h1>Welcome to my website!</h1>
-  <p>Building in progress...</p>
+
+    <header>
+        <h1>Brooke Szajda</h1>
+        <p class="subtitle">About me</p>
+
+        <p>
+            I am a senior computer science undergraduate at the University of Richmond. 
+            My work so far explores information retrieval and multimodal approaches to understanding visual and
+            textual information for research in games and AI.
+            My research interests include machine learning, computer vision,
+            multimodal learning, and trustworthy AI. Broadly, I'd like to pursue research at the intersection of machine learning and computer security.
+            I am interested in exploring
+            how machine learning systems can better understand and retrieve
+            information across different modalities, as well as how these systems
+            can be made more reliable and secure.
+        </p>
+
+        <p>
+            <a href="Brooke_Szajda_CV.pdf" target="_blank">CV ↗</a>
+        </p>
+    </header>
+
+    <section>
+        <h2>Projects & Research</h2>
+
+        <div class="project">
+            <h3>GameGoogle: A Search Engine for Mechanics in Video Games</h3>
+
+            <p>
+                GameGoogle is an information retrieval system designed to help
+                users find specific mechanics and moments in video games using
+                information from game manuals, reviews, and community-created
+                walkthroughs.
+            </p>
+
+            <p>
+                <a href="00089-AIIDE.SzajdaB.pdf">Read GameGoogle! ↗</a>
+            </p>
+
+            <div class="work-in-progress">
+                <h4>Work in Progress</h4>
+
+                <p>
+                    My current research explores incorporating images into the
+                    retrieval process using contrastive learning and human-in-the-loop
+                    image verification. This work investigates how visual information
+                    can be identified, classified, and incorporated into an existing
+                    textual search system. Check out the updated website, <a href="https://gamegoogle.drmilkx.xyz/">GameGoogle2.0</a> !
+                </p>
+            </div>
+        </div>
+
+        <h3>Projects in Progress</h3>
+
+        <div class="project">
+            <h3>Would You Rather: Evaluating Creativity in Small Language Models</h3>
+
+            <p>
+                A web-based system using fine-tuned small language models (SLMs)
+                to generate unique "Would You Rather" hypothetical polls.
+                Using crowdsourced responses, we investigate how model scale
+                relates to generated content and the challenges of evaluating
+                qualities such as novelty and creativity. 
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Reliable Safety Filtering for Fine-Tuned Small Language Models</h3>
+
+            <p>
+                Investigating the reliability of lightweight safety filters for
+                detecting and mitigating undesirable outputs from fine-tuned SLMs in creative contexts.
+                The goal is to develop safeguards that distinguish harmful content
+                from acceptable but unconventional outputs while preserving
+                creative utility and supporting local deployment.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Procedural Generation of Abstract-Cubist Compositions</h3>
+
+            <p>
+                Exploring the use of AI to procedurally generate three-dimensional
+                abstract-cubist compositions as creative guides for dynamic
+                landscape and scenic conceptual illustrations. This work incorporates
+                established artistic composition principles into computer-vision-based
+                procedural content generation.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Sketch-to-3D Hand Pose Generation</h3>
+
+            <p>
+                Developing a proof-of-concept hand-pose generator that maps rough
+                sketches of hands to professional 3D hand figures. The project
+                explores how AI can assist artists with technically challenging
+                aspects of drawing while keeping the artist in control of the
+                creative process and using ethically sourced training data.
+            </p>
+        </div>
+
+    </section>
+
+    <section>
+        <h2>Education</h2>
+
+        <p>
+            <strong>University of Richmond</strong><br>
+            Bachelor of Arts in Computer Science
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Brooke Szajda</p>
+    </footer>
+
 </body>
 </html>
+
